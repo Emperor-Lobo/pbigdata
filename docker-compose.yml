@@ -1,5 +1,7 @@
 version: "3.9"
 
+#Jupiter
+
 services:
   jupyter:
     image: jupyter/datascience-notebook:latest
